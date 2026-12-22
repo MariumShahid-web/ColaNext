@@ -1,0 +1,6 @@
+{
+  "name": "ColaNext",
+  "description": "Bold, refreshing sodas crafted for modern tastes — shop Cola Next, Fizup Next, Fizup Zero, and Rango Next.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
